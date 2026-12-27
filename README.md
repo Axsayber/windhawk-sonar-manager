@@ -1,5 +1,7 @@
 # Sonar Manager
 
+![Sonar Manager — how it works](./images/how-it-works.png)
+
 A [Windhawk](https://windhawk.net) mod that automatically switches the SteelSeries Sonar game-channel preset for running games (auto-match or Games list triggers).
 
 **Version:** 1.2 · **Author:** Axsayber · **Mod ID:** `sonar-manager`
