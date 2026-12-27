@@ -11,7 +11,7 @@
 
 </div>
 
-![Sonar Manager — how it works](./images/how-it-works.png)
+![Sonar Manager — how it works](https://raw.githubusercontent.com/Axsayber/windhawk-mods/main/mods/images/sonar-manager-how-it-works.png)
 
 Watches running processes and switches the **game channel** preset in SteelSeries Sonar to match the game you are playing. When no mapped game is running, it can restore a default preset (or leave Sonar alone).
 
